@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the Zenodo DOI record."
+title: "The FUNDANICS Atomic Decoupling Hypothesis (FADH): Theoretical Foundations, Floquet-Engineered Coupling Modulation, and an Experimental Verification Roadmap"
+authors:
+  - family-names: Sharma
+    given-names: Kratik
+    name-suffix: "(Ontological Cipher)"
+affiliation: "FUNDANICS Research Initiative"
+version: "1.0"
+date-released: "2026-11-29"
+doi: "10.5281/zenodo.24654528"
+url: "https://zenodo.org/records/24654528"
+license: "CC-BY-4.0"
+type: article
